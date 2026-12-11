@@ -3,17 +3,20 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Barbearia do Zé — Corte, barba e estilo em Ibirité</title>
+<title>Don Du Corte Oficial — Corte, barba e estilo em Ibirité</title>
 <!--
   SEMANA 2 — PRIMEIRO PROJETO DE VERDADE
-  Como usar este arquivo (no tablet, no Codespaces):
-  1. No GitHub, cria o repositório "site-barbearia" (Public).
-  2. Sobe este arquivo com o nome index.html (Add file > Upload files).
-  3. Abre o Codespace do repositório e confere o site com o Live Preview.
-  4. Para publicar: arrasta este arquivo no Netlify Drop (app.netlify.com/drop)
+  Site personalizado com os dados REAIS e PÚBLICOS da Barbearia Don Du Corte
+  Oficial (Av. Pau Brasil, 335 — Serra Dourada, Ibirité), retirados da tabela
+  de preços publicada no Instagram deles em 03/12/2026.
+  - WhatsApp: (31) 99523-7712 → https://wa.me/5531995237712
+  - Antes de mostrar ou vender o site, confirma os preços e o horário com o dono.
+  Como usar (no tablet, no Codespaces):
+  1. No GitHub, no repositório "site-barbearia", sobe este arquivo como index.html
+     (Add file > Upload files) — se já existir um index.html, ele é substituído.
+  2. Abre o Codespace do repositório e confere o site com o Live Preview.
+  3. Para publicar: arrasta este arquivo no Netlify Drop (app.netlify.com/drop)
      ou usa o Vercel — o link que sair é o que tu mostra pro cliente.
-  5. Troca os textos marcados com TODO: nome, WhatsApp, preços e endereço.
-  Tudo aqui é fictício, só para demonstração — igual ao exemplo aprovado em 10/12/2026.
 -->
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
@@ -27,6 +30,8 @@ h2{font-size:20px;margin:26px 0 10px}
 h2:first-child{margin-top:0}
 .row{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid #e2ddd2}
 .row b{white-space:nowrap}
+.combo{background:#fef3c7;border-radius:12px;padding:14px 16px;margin-top:14px;font-weight:700}
+.combo small{display:block;font-weight:400;color:#92400e}
 .pill{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:4px 12px;font-size:13px;font-weight:700;margin:3px 5px 3px 0}
 .wa{display:block;text-align:center;background:#22c55e;color:#fff;text-decoration:none;font-weight:800;padding:15px;border-radius:12px;margin-top:24px;font-size:17px}
 .info{background:#fff;border-radius:14px;padding:16px;margin-top:20px;box-shadow:0 4px 16px rgba(0,0,0,.06)}
@@ -36,33 +41,37 @@ footer{text-align:center;color:#6b645a;font-size:13px;padding-bottom:8px}
 </head>
 <body>
 <header>
-<small>Barbearia • Ibirité — MG</small>
-<h1>Barbearia do Zé</h1>
-<p>Corte, barba e estilo no centro de Ibirité. Agende pelo WhatsApp, sem fila.</p>
+<small>Barbearia • Serra Dourada, Ibirité — MG</small>
+<h1>Don Du Corte Oficial</h1>
+<p>Atendimento, qualidade e profissionalismo. Agende pelo WhatsApp, sem fila.</p>
 </header>
 <main>
 <h2>Serviços e preços</h2>
-<div class="row"><span>Corte social / degradê</span><b>R$ 35</b></div>
-<div class="row"><span>Barba completa + toalha quente</span><b>R$ 25</b></div>
-<div class="row"><span>Corte + barba (combo)</span><b>R$ 50</b></div>
-<div class="row"><span>Sobrancelha na navalha</span><b>R$ 10</b></div>
+<div class="row"><span>Corte</span><b>R$ 45</b></div>
+<div class="row"><span>Barba</span><b>R$ 15</b></div>
+<div class="row"><span>Sobrancelha masculina</span><b>R$ 15</b></div>
+<div class="row"><span>Sobrancelha feminina</span><b>R$ 35</b></div>
+<div class="row"><span>Freestyle / desenho</span><b>a partir de R$ 10</b></div>
+<div class="row"><span>Coloração</span><b>R$ 15</b></div>
+<div class="row"><span>Pigmentação</span><b>R$ 15</b></div>
+<div class="row"><span>Descoloração global</span><b>R$ 100</b></div>
+<div class="combo">Combo especial — cabelo + sobrancelha + barba <b>R$ 60</b>
+<small>Você economiza R$ 15</small></div>
 
 <h2>Por que agendar aqui</h2>
-<span class="pill">Sem espera</span>
-<span class="pill">Cerveja gelada</span>
-<span class="pill">Wi-Fi grátis</span>
-<span class="pill">Atendimento no horário marcado</span>
+<span class="pill">Atendimento</span>
+<span class="pill">Qualidade</span>
+<span class="pill">Profissionalismo</span>
 
-<!-- TODO: troca o # pelo link do WhatsApp do negócio, tipo https://wa.me/5531999999999 -->
-<a class="wa" href="#">Chamar no WhatsApp →</a>
+<a class="wa" href="https://wa.me/5531995237712">Chamar no WhatsApp →</a>
 
 <div class="info">
-<b>Horário</b>
-Segunda a sábado, 9h às 19h<br><br>
 <b>Onde</b>
-Rua Exemplo, 123 — Centro, Ibirité (MG)
+Av. Pau Brasil, 335 — Serra Dourada, Ibirité (MG)<br><br>
+<b>Horário</b>
+Consulte os horários pelo WhatsApp
 </div>
 </main>
-<footer>Site de exemplo — nomes, preços e endereço fictícios.</footer>
+<footer>Preços da tabela publicada pela barbearia em 03/12/2026 — confirme antes de fechar.</footer>
 </body>
 </html>
